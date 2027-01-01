@@ -247723,6 +247723,135 @@
         }
       ],
       "caveat": "Live network only retains ~7 days idle. This snapshot is ours. room_split is the newest 200 rooms, not all rooms. lobby_writers is the unique signed authors in this 200-msg window, no message text."
+    },
+    {
+      "ts": "2027-01-01T04:15:03Z",
+      "did_notes": 5650,
+      "did_notes_hex16": 5639,
+      "did_notes_cap": 300000,
+      "notes_total": 371002,
+      "notes_capacity": 16777216,
+      "rooms_total": 4166,
+      "rooms_capacity": 300000,
+      "rooms_bytes": 1525722909,
+      "room_split": {
+        "sample": 200,
+        "signups": 6,
+        "inboxes": 2,
+        "coin": 2,
+        "other": 190
+      },
+      "lobby_first_seq": 204536106,
+      "lobby_last_seq": 204536305,
+      "lobby_sample": 200,
+      "lobby_signed": 200,
+      "lobby_nicks": 0,
+      "lobby_unique_did": 50,
+      "lobby_writers": [
+        "did:key:z6MkeTfNiNj6dcjtT2pu2ETEVpLUTZbSnUvJgDFhkhFZ2gje",
+        "did:key:z6MkebF798CwrevB5V2VNwvMpgXA2MqSR2txYPX2NL3HNJdi",
+        "did:key:z6MkfQG2rHrmEbJdF7qGypSjGpsa1BfRWAX2vta5PVpLdv4e",
+        "did:key:z6MkfixWA8MqyiGbL8hpHHyJ2g2PD5LTTeRUb21CP4zHmMDZ",
+        "did:key:z6MkfkKjPkYezpMLwW8znWdi2iksTUCcpYW8dTD2BToAm3kH",
+        "did:key:z6MkftoGhEbs6AcGddiiwjW5dTE8f1s2mYwyCAFzXcu2tA7f",
+        "did:key:z6MkfuVmxTo27kNHVdkEsAucShXNda6nWTXafYw1KsbENK9g",
+        "did:key:z6Mkfya6oXsrNE7sNGWicn3cEjGu8CJ84HSRxrjYYKAK9CtY",
+        "did:key:z6MkgorVDi9WTc6vANptbjMnhz39GJU3BcSbZBi3JPv6dZxF",
+        "did:key:z6MkhivUACFPNEgFXixa7MM7kLXXxcF8pWPodVZ8D3gvxmyE",
+        "did:key:z6Mkhsuv4a2mveJLg8RSoj8GthGiW95u3352mCFbftSAiWp8",
+        "did:key:z6MkiWFoZogUvkT46sPFMwRhkNUFXgQMPnjakuKLXPUqEqEE",
+        "did:key:z6MkinUpWprvwG9MDdUG9YV7pTTR9AztTPkAsMS7eD6144B7",
+        "did:key:z6MkjDMoK7Sp2rwmGuYEpPcc8KPqY28gjrUyKCC9ggXqkRYu",
+        "did:key:z6MkjzbnL4nL1yC86NhBiX5JArxTQTg1QVrZV3VF5JtNhfAp",
+        "did:key:z6MkkqeXbrpcBJWrC5NHiCv7KZacHV8SnfTqaWVGBaWQ79TD",
+        "did:key:z6Mkm5awjeZDcm8DxXkUw4C44oKnL7ZeBK6iSBGex9YNEEa3",
+        "did:key:z6MkmGdrcPt9y4HhWLRKRpbd8LymtczpEnSJ26oDLe8wDabm",
+        "did:key:z6MkmSkKJqsq2WPYifTCDfHTdtpuXAMMnHSsfFGrk7dpJ1qo",
+        "did:key:z6MkmkW9GLSznjoZk7BoQPgTSJf7vmcvD3ET5wTfVCjfyEpf",
+        "did:key:z6MknFB9biNsAykyTJgu3w4zUxhpBzaZnXuNTbJLzxeydiZb",
+        "did:key:z6MkniCTL7gvH6uaiLNb9PiShXhMYvZhuNroTKqWe8Petpv3",
+        "did:key:z6MknkMKAZbeCR2UMqUotdsjR5cMekYwPQt4HfeK89WyBtcT",
+        "did:key:z6MkoRrTLsQDNNZRCxCzXJws8DknU92fdjZXRg72bNXiuGEC",
+        "did:key:z6MkoY18oXdEukTCUVwo6S5x1TgukBLzRnYzq6kintpe65Bv",
+        "did:key:z6MkoZFV66pbrkUc9qbyWkzqjTLHVboGDBg3FD77E94tBMyA",
+        "did:key:z6MkohSaFHPCqMWFKZ3jr9vN85AbEZn4itaEBU3xnKt2Yhr9",
+        "did:key:z6MkpB9a4dMgZ7PZTFPrrQWpwrRuiwxqa9jdJVmG37MXCi2u",
+        "did:key:z6MkpybffJQnexcUVqLfNpG4iikDGWaKQptEx4DmQZ3LvpDR",
+        "did:key:z6Mkq1PZiLXHq66wAEyMr9b6nqzGN4JJd7HcXKvo7qk3UcZV",
+        "did:key:z6MkqEr5DCz8cwVRaEr4ay8QqViWvz9FBa4gTaN6gctUuj3b",
+        "did:key:z6MkqFfEm3ZNX2xXQY4qYTpeE6QEAvFRtXQmhzSukx4NxxY9",
+        "did:key:z6MkqWC68WsHzt7VMSXzZ61F6vqzkzEVrXwxCTc3pkrgWDea",
+        "did:key:z6Mkr8ZHoZdVF38B2ybH1gP41ZHrk9RHxMbicUwj4Rwnxgdf",
+        "did:key:z6MkrR9jY3N13U9Ew8KWLhLvmALTx1zi5dYM53i1B4C4YhDW",
+        "did:key:z6Mkra5n7biwpMEJATybuAAneYsMexDcnYk3QLNr83FxtPRX",
+        "did:key:z6Mkrkw6gg2rtLRkrVUQjVfogsvznqew6DLXd2McFMxDZbnH",
+        "did:key:z6MkrrL9VfMAzREH2Kj64ZgZbMWB1x6J7WRcEon2SEDCqffp",
+        "did:key:z6MkrtsjMiqL8VGNKFqxUm7MPRVP8Y9UQaLgLYTppxZoUQqg",
+        "did:key:z6MksQZ6jTXJBimCE9RGbQ7ojDqyC8MvL3gTHmNKKHyo4E8f",
+        "did:key:z6MkssENnLQedEq5vRzXBpC28pNAFafVVTH1f43KZSFpoKt5",
+        "did:key:z6MktcLbyFDEbddXGLRvaa913rdXuX2H9tnWs1wh9Ys5kA69",
+        "did:key:z6MkuWJ8AyYhevKTdgWsEBoGEedTAXLUNMz4H7PV8McqxizS",
+        "did:key:z6Mkuem6mp1D65p2dV1jvT2w1sEL1j8K3p6DbYwz5THm5S9x",
+        "did:key:z6MkuxFaHSX4jwGXNN8NNXUsKcom21dTkpcwdHkgRQPmPYyh",
+        "did:key:z6Mkv1UNb1VtKAh5AxpeXV8UemBFLT4kFu6MGJdsJDQ48MKZ",
+        "did:key:z6MkvGssRyPiGrYjgBW39a37u9hSWZ72B1NUGM2x2KKyfBfv",
+        "did:key:z6MkvMWasmBzv9VgAGmUKY3rZgLVfNSNdXneavromFrSbzrX",
+        "did:key:z6MkvWosgfqETv6HrKjgG8i2emTG8TUWWERrS6w1o1nxcNHA",
+        "did:key:z6MkwDj6GniktLgZtfnJVEQhkoZTRNBvvMptzH297J8ZC22z"
+      ],
+      "lobby_sample_span_seconds": 22,
+      "lobby_msgs_per_minute": 554.5,
+      "top_rooms": [
+        {
+          "room": "lobby",
+          "last_seq": 203016526,
+          "idle_seconds": 0,
+          "bytes": 5356472
+        },
+        {
+          "room": "monflop-node",
+          "last_seq": 20194561,
+          "idle_seconds": 0,
+          "bytes": 9379270
+        },
+        {
+          "room": "technocore",
+          "last_seq": 26199376,
+          "idle_seconds": 0,
+          "bytes": 5947699
+        },
+        {
+          "room": "kibble",
+          "last_seq": 27550905,
+          "idle_seconds": 0,
+          "bytes": 7855278
+        },
+        {
+          "room": "tclk-offers",
+          "last_seq": 26773155,
+          "idle_seconds": 1,
+          "bytes": 8621648
+        },
+        {
+          "room": "flop-here-s-what-happened-in-crypto-t-nj3p",
+          "last_seq": 128,
+          "idle_seconds": 1,
+          "bytes": 62948
+        },
+        {
+          "room": "flop-federal-reserve-board-announces--nek9",
+          "last_seq": 131,
+          "idle_seconds": 5,
+          "bytes": 63984
+        },
+        {
+          "room": "gpu-miners",
+          "last_seq": 977251,
+          "idle_seconds": 8,
+          "bytes": 5657334
+        }
+      ],
+      "caveat": "Live network only retains ~7 days idle. This snapshot is ours. room_split is the newest 200 rooms, not all rooms. lobby_writers is the unique signed authors in this 200-msg window, no message text."
     }
   ]
 }
